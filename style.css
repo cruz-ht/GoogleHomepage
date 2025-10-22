@@ -1,0 +1,142 @@
+/* basic Page Layout per Section */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-size: 21px;
+    color: #971919;
+    background-color: #fffcee;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+header{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 30px;
+}
+footer{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 40px;
+    background-color: #fff8dc;
+}
+
+
+
+/* left & Right Navigation */
+.leftNav li  {
+    display: block;
+    padding: 14px 16px;
+    float: left;
+}
+.rightNav li  {
+    display: block;
+    padding: 14px 16px;
+    float: right;
+
+}
+.leftNav a,
+.rightNav a{
+    text-decoration: none;
+    
+}
+.leftNav a:hover,
+.rightNav a:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/*right Navigation Logos */
+.gapps {
+  width: 20px;
+}
+.account {
+    width: 23px;
+}
+
+
+
+/*The searchBar */
+
+.main {
+    display: flex;
+    flex-direction: column;
+}
+.searchBox input[type="text"] {
+  width: 300px;
+  padding: 12px 16px;
+  font-size: 20px;
+  border:none;
+  outline: none;
+}
+.searchIcon {
+  width: 20px;  
+  margin-left: 28vh;        
+  cursor: pointer;   
+}
+.searchBox {
+  display: flex;
+  align-items: center;
+  width: 62vh;
+  max-width: 100%;
+  border: 3px solid #ffdf33;
+  border-radius: 26px;
+  padding: 10px 20px;
+}
+.glogo {
+  width: 60vh;
+
+}
+
+/* reactive Buttons Under SearchBar */
+
+.buttonContainer {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap:50px;
+}
+button {
+    background-color: #fff5bf;
+    border: 3px solid #ffdf33;
+    border-radius: 20px;
+    padding: 5px 20px;
+    cursor: pointer;
+}
+button:hover{
+    border: 3px solid #bdb4f6;
+}
+.luckyBtn{
+    transition: all 0.2s ease;
+}
+
+
+/* footer */
+footer ol{
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    background-color: #fff8dc;
+
+}
+footer a{
+    text-decoration: none;
+    background-color: #fff8dc;
+
+}
+footer a:hover{
+    text-decoration: underline;
+}

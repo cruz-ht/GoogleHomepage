@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JC| Google Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+
+
+    <header>
+       <nav class="leftNav">
+            <ul>
+                <li><a href="https://about.google/?fg=1&utm_source=google-US&utm_medium=referral&utm_campaign=hp-header">About</a> </li>
+                <li><a href="https://store.google.com/US?utm_source=hp_header&utm_medium=google_ooo&utm_campaign=GS100042&hl=en-US">Store</a></li>
+            </ul>
+        </nav>
+
+        <nav class="rightNav">
+            <ol>
+                 <li><a href="https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/&ec=futura_exp_og_so_72776762_e">
+                    <img src="images/logos/account sign in.png" alt="Sign In" class="account"></a></li>
+
+                <li><a href=#>
+                    <img src="images/logos/squaredot.png" alt="Google Apps" class="gapps"></a></li>
+
+                <li><a href="https://www.google.com/imghp?hl=en&ogbl">Images</a></li>
+
+                <li><a href="https://mail.google.com/mail/&ogbl">Gmail</a></li>
+                
+            </ol>
+        </nav>
+    </header>
+
+
+
+    <main class="main">
+        <img  src="images/logos/glogo.png" alt="Google Logo" class="glogo"/>
+
+    <section class="searchBar">
+        <form action="https://www.google.com/search" method="get" class="searchinput">
+            <div class="searchBox">
+                <input type="text" placeholder="Search anything" name="q" aria-label="search box">
+                <input type="image" src="images/logos/magglass.png" alt="Search Button" class="searchIcon" onclick="showSearchAlert()">
+            </div>
+        </form>
+    </section>
+        <div class="buttonContainer">
+            <button class="searchBtn" onclick="showSearchAlert()">Google Search</button>
+            <button class="luckyBtn" id="luckyBtn">Hello</button>
+        </div>
+    </main>
+
+
+
+    <footer>
+       
+        <nav class="leftBottom">
+            <ol>
+                <li><a href="https://google.com/search/howsearchworks/?fg=1">How Search works</a></li>
+                <li><a href="https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1">Business</a></li>
+                <li><a href="https://business.google.com/us/google-ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1">Advertising</a></li>
+            </ol>
+        </nav>
+
+        <nav class="rightBottom">
+            <ol>
+                <li><a href="https://policies.google.com/privacy?hl=en&fg=1">Privacy</a></li>
+                <li><a href="https://policies.google.com/terms?hl=en&fg=1">Terms</a></li>
+                <li><a href=”#”>Settings</a></li>
+
+            </ol>
+        </nav>
+
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
